@@ -1,0 +1,789 @@
+/* ===== GLOBAL RESET (STOP SHAKING) ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* prevents side scroll */
+  font-family: "Georgia", serif;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== COMMON SECTION STYLE ===== */
+section {
+  width: 100%;
+}
+
+.sectionHeading {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #3e2f2f;
+}
+
+.sectionSubText {
+  color: #777;
+  margin-bottom: 35px;
+  font-size: 15px;
+}
+
+/* ===== BRIDAL EXPERIENCE ===== */
+.bridalExperience {
+  padding: 60px 20px;
+  background-color: #fff7f2;
+  text-align: center;
+}
+
+.experienceGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.experienceCard {
+  background-color: #ffffff;
+  padding: 25px;
+  border: 1px solid #eee;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experienceCard h3 {
+  color: #6b2d2d;
+  margin-bottom: 10px;
+}
+
+.experienceCard p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Hover only on desktop */
+@media (hover: hover) {
+  .experienceCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  }
+}
+
+/* ===== COLLECTIONS ===== */
+.collections {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.collection-box {
+  padding: 30px;
+  background: #f3e7da;
+  border: 1px solid #e5d3c3;
+  transition: transform 0.3s ease;
+}
+
+.collection-box h3 {
+  color: #6b2d2d;
+}
+
+@media (hover: hover) {
+  .collection-box:hover {
+    transform: scale(1.03);
+  }
+}
+
+/* ===== APPOINTMENT SECTION ===== */
+.appointment {
+  background: #e8cfc4;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.appointment h2 {
+  color: #5a2d2d;
+  margin-bottom: 15px;
+}
+
+.appointment p {
+  color: #6d4c4c;
+  margin-bottom: 25px;
+}
+
+/* ===== BUTTON STYLE ===== */
+.primaryBtn {
+  padding: 12px 28px;
+  background-color: #6b2d2d;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.primaryBtn:hover {
+  background-color: #4b1f1f;
+}
+
+/* ===== TABLET VIEW ===== */
+@media (max-width: 992px) {
+  .sectionHeading {
+    font-size: 26px;
+  }
+
+  .experienceGrid,
+  .collection-grid {
+    gap: 18px;
+  }
+}
+
+/* ===== MOBILE VIEW ===== */
+@media (max-width: 600px) {
+
+  .sectionHeading {
+    font-size: 22px;
+  }
+
+  .sectionSubText {
+    font-size: 14px;
+  }
+
+  .bridalExperience,
+  .collections,
+  .appointment {
+    padding: 40px 15px;
+  }
+
+  .experienceCard,
+  .collection-box {
+    padding: 20px;
+  }
+
+  .primaryBtn {
+    width: 100%;
+    max-width: 260px;
+  }
+}
+
+
+
+.footerClassic {
+  background: #f7efe7;
+  padding-top: 50px;
+  border-top: 1px solid #e0d6cc;
+}
+
+.footerContainer {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  padding: 0 20px 40px;
+}
+
+.footerColumn h3 {
+  color: #6b2d2d;
+  margin-bottom: 15px;
+}
+
+.footerColumn ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footerColumn ul li {
+  margin-bottom: 8px;
+  color: #666;
+  cursor: pointer;
+}
+
+.footerColumn ul li:hover {
+  color: #6b2d2d;
+}
+
+.footerLogo {
+  color: #6b2d2d;
+  margin-bottom: 10px;
+}
+
+.footerBottom {
+  text-align: center;
+  padding: 15px;
+  background: #eaded2;
+  font-size: 14px;
+}
+
+
+
+
+/* SECTION */
+.bridalProducts {
+  padding: 60px 15px;
+}
+
+/* TITLE */
+.sectionTitle {
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+}
+
+/* REMOVE BOOTSTRAP GUTTER PROBLEM */
+.bridalGrid {
+  --bs-gutter-x: 18px;
+  --bs-gutter-y: 28px;
+}
+
+/* CARD */
+.bridalCard {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+/* IMAGE MUST DOMINATE */
+.bridalCard img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+/* INFO SMALL — NOT CLUMSY */
+.bridalInfo {
+  padding: 12px 6px 18px;
+  text-align: center;
+}
+
+.bridalInfo p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.bridalInfo span {
+  font-size: 14px;
+  color: #b76e79;
+}
+
+/* SOFT HOVER ONLY FOR DESKTOP */
+@media (min-width: 992px) {
+  .bridalCard:hover {
+    transform: translateY(-6px);
+  }
+}
+
+/* 📱 MOBILE FIX — BIG SQUARE LOOK */
+@media (max-width: 768px) {
+
+  .sectionTitle {
+    font-size: 22px;
+    margin-bottom: 25px;
+  }
+
+  .bridalCard img {
+    height: 260px;   /* BIG image for mobile */
+  }
+
+  .bridalInfo p {
+    font-size: 14px;
+  }
+
+  .bridalGrid {
+    --bs-gutter-x: 12px; /* reduce side gap */
+    --bs-gutter-y: 20px;
+  }
+}
+
+
+
+
+/* SECTION */
+.bridalSection {
+  padding: 70px 15px;
+  background: #faf9f7;
+}
+
+/* HEADING */
+.bridalHeading {
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  margin-bottom: 50px;
+}
+
+/* GRID SPACING */
+.bridalRow {
+  --bs-gutter-x: 26px;
+  --bs-gutter-y: 42px;
+}
+
+/* ITEM */
+.bridalItem {
+  text-align: center;
+}
+
+/* IMAGE FRAME (Classic Photo Feel) */
+.imageFrame {
+  background: #fff;
+  padding: 10px;
+  border: 1px solid #e6e2dc;
+  transition: 0.4s ease;
+}
+
+/* IMAGE */
+.imageFrame img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  display: block;
+}
+
+/* SOFT HOVER LIKE DESIGNER SITE */
+.imageFrame:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* TEXT */
+.bridalText {
+  margin-top: 14px;
+}
+
+.bridalText h6 {
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.bridalText p {
+  font-size: 14px;
+  color: #b48a78;
+  margin: 0;
+}
+
+/* 📱 MOBILE — BIG IMAGES, NOT SMALL */
+@media (max-width: 768px) {
+
+  .imageFrame img {
+    height: 270px;
+  }
+
+  .bridalHeading {
+    font-size: 22px;
+    margin-bottom: 30px;
+  }
+
+  .bridalRow {
+    --bs-gutter-x: 14px;
+    --bs-gutter-y: 26px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+/* Remove unwanted spacing */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia', serif;
+}
+
+/* CARD STYLE */
+.wedding-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    height: 260px;              /* Desktop height */
+}
+
+/* IMAGE FULL COVER */
+.wedding-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;          /* Makes image fill card properly */
+    transition: 0.4s ease;
+}
+
+/* DARK OVERLAY */
+.overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 18px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.7));
+    color: white;
+    text-align: center;
+}
+
+/* TEXT */
+.overlay h5 {
+    margin: 0;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+/* BUTTON */
+.overlay button {
+    margin-top: 8px;
+    padding: 6px 14px;
+    border: none;
+    background: #fff;
+    color: #000;
+    font-size: 13px;
+    border-radius: 20px;
+}
+
+/* HOVER EFFECT */
+.wedding-card:hover img {
+    transform: scale(1.08);
+}
+
+/* ---------------- MOBILE FIX ---------------- */
+
+/* Makes cards BIG and square in mobile */
+@media (max-width: 576px) {
+
+    .wedding-card {
+        height: 210px;      /* Bigger image in mobile */
+        border-radius: 10px;
+    }
+
+    .overlay h5 {
+        font-size: 14px;
+    }
+
+    .overlay button {
+        font-size: 11px;
+        padding: 5px 10px;
+    }
+}
+
+
+
+
+
+
+/* ===== Schedule Visit Section ===== */
+.schedule-section {
+    padding: 70px 20px;
+    background-color: #f8f4f1;
+}
+
+.schedule-title {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #2c2c2c;
+    letter-spacing: 1px;
+}
+
+.schedule-sub {
+    color: #777;
+    margin-top: 8px;
+}
+
+/* Form Styling */
+.visit-form {
+    background: #ffffff;
+    padding: 35px;
+    border: 1px solid #eee;
+}
+
+/* Inputs */
+.visit-form .form-control {
+    border-radius: 0;
+    padding: 12px;
+    font-size: 15px;
+    border: 1px solid #ddd;
+}
+
+.visit-form .form-control:focus {
+    box-shadow: none;
+    border-color: #c8a27a;
+}
+
+/* Button */
+.book-btn {
+    background-color: #2c2c2c;
+    color: #fff;
+    padding: 12px;
+    font-size: 15px;
+    letter-spacing: 1px;
+    border: none;
+}
+
+.book-btn:hover {
+    background-color: #a67c52;
+}
+
+/* Mobile Responsive */
+@media (max-width:576px) {
+    .schedule-title {
+        font-size: 24px;
+    }
+
+    .visit-form {
+        padding: 20px;
+    }
+}
+
+
+
+.aboutSection {
+  padding: 70px 20px;
+  background: #f9f6f2;
+}
+
+/* Intro */
+.aboutMainTitle {
+  font-size: 34px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.aboutLead {
+  max-width: 700px;
+  margin: auto;
+  color: #777;
+  line-height: 1.8;
+}
+
+/* Story Block */
+.aboutBlock {
+  margin-top: 60px;
+}
+
+.aboutImage {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+/* Values */
+.aboutValues {
+  margin-top: 70px;
+}
+
+.valueCard {
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #eee;
+  height: 100%;
+}
+
+.valueCard h5 {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.valueCard p {
+  color: #666;
+  font-size: 15px;
+}
+
+/* Experience */
+.aboutExperience {
+  margin-top: 70px;
+  padding: 40px;
+  background: #efe3d8;
+}
+
+.aboutExperience p {
+  max-width: 650px;
+  margin: auto;
+  color: #555;
+  line-height: 1.9;
+}
+
+
+
+.aboutJourney {
+  padding: 80px 20px;
+  background: #ffffff;
+}
+
+/* Heading */
+.journeyTitle {
+  font-size: 36px;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.journeySubtitle {
+  color: #888;
+  font-size: 16px;
+}
+
+/* Timeline */
+.journeyTimeline {
+  max-width: 750px;
+  margin: 50px auto;
+}
+
+.timelineItem {
+  padding: 25px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.timelineItem h4 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.timelineItem p {
+  color: #666;
+  line-height: 1.8;
+}
+
+/* Feature Block */
+.featureBlock {
+  margin-top: 70px;
+}
+
+.featureImage {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+/* Philosophy Section */
+.philosophy {
+  margin-top: 80px;
+  padding: 50px 20px;
+  background: #f4eee8;
+}
+
+.philosophy p {
+  max-width: 650px;
+  margin: auto;
+  color: #555;
+  line-height: 1.9;
+}
+
+.contactSection {
+  padding: 70px 20px;
+  background: #f9f6f2;
+}
+
+/* Heading */
+.contactHeader h2 {
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.contactHeader p {
+  color: #777;
+}
+
+/* Layout */
+.contactWrapper {
+  margin-top: 40px;
+}
+
+/* Info Cards */
+.contactInfo .infoCard {
+  background: #ffffff;
+  padding: 22px;
+  margin-bottom: 18px;
+  border: 1px solid #eee;
+}
+
+.infoCard h5 {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.infoCard p {
+  color: #666;
+  margin: 0;
+}
+
+/* Map */
+.mapBox {
+  overflow: hidden;
+  margin-bottom: 25px;
+  border: 1px solid #eee;
+}
+
+/* Form */
+.contactForm {
+  background: #ffffff;
+  padding: 25px;
+  border: 1px solid #eee;
+}
+
+.contactForm h4 {
+  margin-bottom: 20px;
+}
+
+.form-control {
+  border-radius: 0;
+  padding: 10px;
+}
+
+/* Button */
+.submitBtn {
+  background: #d6bfa9;
+  border: none;
+  padding: 10px 28px;
+  color: #fff;
+}
+
+.submitBtn:hover {
+  background: #c4a88d;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .contactSection {
+    padding: 50px 15px;
+  }
+}
+
+
+.loginPage {
+  background: #f5f3ef;
+}
+
+/* Card Styling */
+.loginCard {
+  border: none;
+  padding: 20px;
+}
+
+/* Input look */
+.form-control {
+  border-radius: 0;
+  padding: 10px;
+}
+
+/* Button */
+.btn-primary {
+  padding: 10px;
+  border-radius: 0;
+}
